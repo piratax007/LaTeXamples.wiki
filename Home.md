@@ -21,6 +21,7 @@ Aquí encuentra una breve descripción de cada uno de los contenidos del reposit
 * **`inequations.tex`** comandos y ambientes para representar intervalos sobre la recta real y la solución de inecuaciones mediante gráfica de signos.
 
 # templates <a name = "templates"></a>
+* **`beamerthemesorbone.sty`** Plantilla para presentaciones.
 
 # packages <a name = "packages"></a>
 
